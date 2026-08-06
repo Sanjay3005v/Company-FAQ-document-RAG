@@ -1,0 +1,14 @@
+Q: What are your working hours?
+A: Monday to Friday, 9 AM to 6 PM.
+
+Q: Where is your office located?
+A: 221 Business Street, New York.
+
+Q: How can I reset my password?
+A: Click "Forgot Password" on the login page.
+
+Q: What is your refund policy?
+A: Refunds are accepted within 30 days of purchase.
+
+Q: How can I contact customer support?
+A: Email support@company.com or call +1-123-456-7890.
